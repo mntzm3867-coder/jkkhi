@@ -1,0 +1,13 @@
+{
+  "required": true,
+  "package": "com.example.alimh.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "JkkhiBaseMixin",
+    "JkkhiUseMixin",
+    "JkkhiStackMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
